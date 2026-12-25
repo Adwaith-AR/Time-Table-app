@@ -7,3 +7,17 @@
 - Navigation buttons for switching days
                                                   
 
+## How to use
+
+- clone the repo
+- open the latest version folder
+- select the apk file and install it in your android phone
+- select the Timetable app form the app menu
+
+## Customize
+
+- clone the repo
+- open the  version folder you want to customize
+- select the abb file 
+- open it in your ide
+- done
